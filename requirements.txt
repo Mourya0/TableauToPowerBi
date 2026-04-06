@@ -1,0 +1,7 @@
+requests
+pandas
+pyyaml
+python-dotenv
+msal
+azure-identity
+tableauhyperapi

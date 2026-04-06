@@ -1,0 +1,8 @@
+tableau:
+  site_name: "your-site-name"
+  data_sources:
+    - "datasource-id-1"
+    - "datasource-id-2"
+
+powerbi:
+  workspace_id: "your-workspace-id"
