@@ -43,7 +43,11 @@ def main():
         tableau_token = tableau_auth.authenticate()
 
         # Extract Tableau data
-        extractor = TableauExtractor(tableau_auth, config['tableau']['data_sources'])
+        extractor = TableauExtractor(
+            tableau_auth,
+            config['tableau']['data_sources'],
+            config.get('output', {})
+        )
         data_sources = extractor.extract_data()
 
         # Authenticate Power BI

@@ -20,6 +20,18 @@ This tool migrates Tableau datasets to Power BI datasets using REST APIs.
 
 4. Update `src/config/config.yaml` with your settings.
 
+## Output Format
+
+The tool can export extracted Tableau data to XML files. Set the output format and folder in `src/config/config.yaml`:
+
+```yaml
+output:
+  format: "xml"
+  folder: "output"
+```
+
+The XML files are written to the configured folder during extraction.
+
 ## Authentication
 
 ### Tableau

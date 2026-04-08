@@ -6,3 +6,7 @@ tableau:
 
 powerbi:
   workspace_id: "your-workspace-id"
+
+output:
+  format: "xml"
+  folder: "output"
